@@ -3,6 +3,7 @@
 <!-- Header -->
 <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:4F46E5,50:7C3AED,100:A855F7&text=Gautam%20Singh&fontColor=ffffff&fontSize=55&fontAlignY=40&desc=Software%20Engineer%20•%20AI%20Engineer%20•%20Product%20Builder&descAlignY=60"/>
 
+
 </div>
 
 <div align="center">
@@ -28,7 +29,7 @@
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge"/>
 </a>
 
-<a href="mailto:gautamsr46@gmail.com">
+<a href="mailto:workwithgautamsingh@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge"/>
 </a>
 
@@ -44,7 +45,7 @@
 
 </div>
 
----
+
 
 ## 🚀 About Me
 
@@ -66,7 +67,8 @@ Computer Science Postgraduate student at **Sharda University**, Specializing in 
 - Research Opportunities
 - Product Engineering Teams
 
----
+<!-- Animated Divider -->
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%">
 
 # Tech Stack
 
@@ -94,7 +96,7 @@ Computer Science Postgraduate student at **Sharda University**, Specializing in 
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,gcp,git,github,linux,vscode"/>
 </p>
 
----
+<!-- Animated Divider --> <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%">
 
 # AI / ML Expertise
 
@@ -109,7 +111,7 @@ Computer Science Postgraduate student at **Sharda University**, Specializing in 
 | MLOps | Intermediate | AI Deployment and Monitoring |
 | Applied Research | Intermediate | Multimodal Spatial Temporal Mapping |
 
----
+<!-- Animated Divider --> <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%">
 
 # Experience
 
@@ -117,20 +119,23 @@ Computer Science Postgraduate student at **Sharda University**, Specializing in 
 
 **November 2025 – May 2026**
 
-Worked on mobile product engineering, deployment systems, authentication workflows, and production releases.
+Worked on AI & ML development, data preprocessing, model training, and Generative AI technologies using Python, alongside SEO activities including keyword research, on-page and off-page optimization, content optimization, and improving website performance and search engine visibility.
 
-### Scope of Work
+### Key Responsibilities
 
-- Improved UI and user retention
-- Maintained CI/CD pipelines
-- Implemented refresh token architecture
-- Integrated Twilio notifications
-- Built Android and iOS optimizations
-- Assisted in Version 2 release deployment
+- Develop and test AI/ML models using Python.
+- Perform data collection, preprocessing, and analysis.
+- Explore Generative AI, LLMs, and emerging AI technologies.
+- Train, evaluate, and optimize machine learning models.
+- Build AI-powered applications and intelligent solutions.
+- Conduct keyword research and competitor analysis.
+- Implement SEO strategies to improve website rankings and organic visibility.
+- Perform on-page/off-page SEO and optimize website content, meta titles, and descriptions.
+- Monitor organic traffic, keyword rankings, and website performance using Google Search Console and Google Analytics.
 
 ### Skills
 
-`React Native` `AI` `Authentication` `Mobile Development` `Workflow`
+`Artificial Intelligence` `Generative AI & LLMs` `SEO Optimization` `Model Training & Evaluation`
 
 ---
 
@@ -185,29 +190,23 @@ open_to:
   - AI/ML Engineering Roles
   - Research Collaborations
 
----
-## 📫 Let's Connect
+<!-- Animated Divider -->
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%"><h3>💬 Let's connect and build something amazing together!</h3>
 
 <div align="center">
-
-**💼 Open for Collaboration & Internship Opportunities**
 
 <p>
 <a href="https://www.linkedin.com/in/gautamsingh139/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="mailto:gautamsr46@gmail.com">
+<a href="mailto:workwithgautamsingh@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=gautamrajput139&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS"/>
-
 </div>
 
 <div align="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="350">
 
 ---
 
