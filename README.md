@@ -21,7 +21,6 @@
 
 <div align="center">
 
-![](https://img.shields.io/badge/Location-Noida%2C%20India-4F46E5?style=for-the-badge)
 
 <a href="https://your-portfolio.vercel.app">
 <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge"/>
@@ -44,7 +43,6 @@
 <div align="center">
 
 ![](https://komarev.com/ghpvc/?username=gautamsingh139&style=for-the-badge&color=7C3AED)
-![](https://img.shields.io/github/followers/gautamsingh139?style=for-the-badge&color=7C3AED)
 ![](https://img.shields.io/github/stars/gautamsingh139?affiliations=OWNER&style=for-the-badge&color=7C3AED)
 
 </div>
