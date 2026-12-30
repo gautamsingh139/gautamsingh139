@@ -14,8 +14,6 @@
 <div align="center">
 
 ![](https://img.shields.io/badge/MCA%20AI%20&%20ML%20Computer%20Science-Sharda%20University-7C3AED?style=for-the-badge)
-![](https://img.shields.io/badge/Dean's%20List-Award%20Holder-A855F7?style=for-the-badge)
-![](https://img.shields.io/badge/Google%20Cloud-GenAI%20Academy-6366F1?style=for-the-badge)
 
 </div>
 
@@ -43,7 +41,6 @@
 <div align="center">
 
 ![](https://komarev.com/ghpvc/?username=gautamsingh139&style=for-the-badge&color=7C3AED)
-![](https://img.shields.io/github/stars/gautamsingh139?affiliations=OWNER&style=for-the-badge&color=7C3AED)
 
 </div>
 
