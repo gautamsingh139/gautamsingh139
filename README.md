@@ -46,7 +46,7 @@
 
 ---
 
-# About Me
+## 🚀 About Me
 
 > *Tech-focused, research-oriented, socially aware, and project-driven candidate with growing industry exposure.*
 
