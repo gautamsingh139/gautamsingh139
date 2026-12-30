@@ -54,7 +54,8 @@ I love building impactful products that blend technology with human well-being.
 
 Software Engineer and AI Engineer focused on building production-grade systems that combine intelligent automation, scalable backend architecture, and modern user experiences.
 
-Currently pursuing a MCA (Master of Computer Applications) at Sharda   University while actively developing AI-powered applications, fintech systems, developer tooling, cloud-native products, and research-driven software.
+Computer Science Postgraduate student at **Sharda University**, Specializing in **Artificial Intelligence and Machine Learning (AI & ML)**, with experience in AI development, machine learning projects, and research. Passionate about building intelligent solutions and applying AI technologies to real-world challenges.
+
 
 ### Open To
 
