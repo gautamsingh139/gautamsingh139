@@ -21,7 +21,7 @@
 <div align="center">
 
 
-<a href="https://your-portfolio.vercel.app">
+<a href="https://gautam-singh-ai-portfolio.fantasticbrass65.chatgpt.site">
 <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge"/>
 </a>
 
